@@ -1,6 +1,10 @@
 /*
     time: On
     space:O1
+
+    note: 
+    1. need to update last end to min of the 2 when overlap
+    2. sort before accessing the first element or it messes up the result.
 */
 public class Solution {
     public int FindMinArrowShots(int[][] points) {
